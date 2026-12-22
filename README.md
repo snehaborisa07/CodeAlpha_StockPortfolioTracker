@@ -2,8 +2,6 @@
 A simple Stock Portfolio Tracker developed using Python as part of CodeAlpha Internship.
 
 
-# CodeAlpha_StockPortfolioTracker
-
 ## About the Project
 A simple Stock Portfolio Tracker developed using Python as part of the CodeAlpha Internship.
 
